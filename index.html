@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seongjin Kim</title>
-    <meta name="description" content="Seongjin Kim - Researcher at Sungkyunkwan University, Center for AI Finance. Financial Mathematics, Stochastic Analysis, Kyle-Back Equilibrium.">
+    <meta name="description" content="Seongjin Kim - Postdoctoral Researcher at Sungkyunkwan University, Center for AI Finance. Financial Mathematics, Stochastic Analysis, Kyle-Back Equilibrium.">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -108,7 +108,10 @@
         .email a:hover { text-decoration: underline; }
 
         /* Section styling */
-        section { margin-top: 48px; }
+        section { margin-top: 48px; scroll-margin-top: 76px; }
+        .home-photo { max-width: 100%; }
+        .quick-links { margin-top: 18px; }
+        .status-submitted { background: #eef2f6; color: #475569; }
         h2 {
             font-size: 22px;
             font-weight: 600;
@@ -284,14 +287,14 @@
 <nav>
     <div class="nav-inner">
         <a href="#" class="site-name">Seongjin Kim</a>
-        <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
-        <ul class="nav-links">
+        <button class="hamburger" aria-label="Toggle navigation" aria-controls="navigation-links" aria-expanded="false" onclick="const open = document.querySelector('.nav-links').classList.toggle('open'); this.setAttribute('aria-expanded', String(open));">&#9776;</button>
+        <ul class="nav-links" id="navigation-links">
             <li><a href="#about">About</a></li>
             <li><a href="#research">Research</a></li>
             <li><a href="#publications">Publications</a></li>
             <li><a href="#presentations">Presentations</a></li>
             <li><a href="#teaching">Teaching</a></li>
-            <li><a href="#cv">CV</a></li>
+            <li><a href="CV_SeongjinKim.pdf">CV</a></li>
             <li><a href="#photos">Photos</a></li>
         </ul>
     </div>
@@ -306,11 +309,12 @@
                 <h1>Seongjin Kim</h1>
                 <div class="name-kr">김성진</div>
                 <div class="affiliation">
-                    Postdoctoral Researcher<br>
+                    Postdoctoral Researcher (March 2026–present)<br>
                     Center for AI Finance (CAIF)<br>
                     Sungkyunkwan University, Korea
                 </div>
                 <div class="email">Email: <a href="mailto:seongjinkim@skku.edu">seongjinkim@skku.edu</a></div>
+                <div class="quick-links"><a class="cv-link" href="CV_SeongjinKim.pdf">Curriculum Vitae (PDF)</a></div>
             </div>
             <img src="profile.jpeg" alt="Seongjin Kim" class="home-photo">
         </div>
@@ -320,7 +324,7 @@
     <section id="research">
         <h2>Research Interests</h2>
         <p class="research-intro">
-            My research lies in the fields of financial mathematics and stochastic analysis. I am particularly interested in asymmetric information problems in market microstructure, with a focus on the Kyle-Back equilibrium framework.
+            My research is in financial mathematics and stochastic analysis, with a focus on asymmetric information and strategic market making in Kyle-Back equilibrium models. My current work also explores automated market makers (AMMs).
         </p>
         <ul class="interests-list">
             <li>Financial Mathematics</li>
@@ -332,24 +336,10 @@
         </ul>
     </section>
 
-    <!-- Education -->
-    <section id="education">
-        <h2>Education</h2>
-        <div class="edu-item">
-            <div class="edu-degree">Ph.D. in Mathematical Sciences</div>
-            <div class="edu-school">Ulsan National Institute of Science and Technology (UNIST), Ulsan, Korea</div>
-            <div class="edu-detail">September 2020 – February 2026 &nbsp;|&nbsp; Advisor: Jin Hyuk Choi</div>
-        </div>
-        <div class="edu-item">
-            <div class="edu-degree">B.S. in Mathematics Education</div>
-            <div class="edu-school">Sangmyung University, Seoul, Korea</div>
-            <div class="edu-detail">March 2014 – August 2020</div>
-        </div>
-    </section>
 
     <!-- Publications -->
     <section id="publications">
-        <h2>Publications</h2>
+        <h2>Publications and Submitted Manuscripts</h2>
 
         <h3>Published</h3>
 
@@ -377,13 +367,34 @@
             <span class="pub-status status-published">Published</span>
         </div>
 
-        <h3>Under Revision</h3>
+        <h3>Submitted Manuscripts</h3>
 
         <div class="pub-item">
             <div class="pub-title">Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility</div>
-            <div class="pub-authors">Jin Hyuk Choi, Seongjin Kim, and Byung Hwa Lim</div>
-            <div class="pub-journal">Under revision at SIAM Journal on Financial Mathematics</div>
-            <span class="pub-status status-revision">Under Revision</span>
+            <div class="pub-authors">Seongjin Kim, Jin Hyuk Choi, and Byung Hwa Lim</div>
+            <div class="pub-journal">SIAM Journal on Financial Mathematics — minor revision</div>
+            <span class="pub-status status-revision">Minor Revision</span>
+        </div>
+
+        <div class="pub-item">
+            <div class="pub-title">A Recursive Monitoring Game with Unbounded Attack Intensities and Stochastic Restarts</div>
+            <div class="pub-authors">Jin Hyuk Choi, Kookyoung Han, and Seongjin Kim</div>
+            <span class="pub-status status-submitted">Submitted</span>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+        <div class="edu-item">
+            <div class="edu-degree">Ph.D. in Mathematical Sciences</div>
+            <div class="edu-school">Ulsan National Institute of Science and Technology (UNIST), Ulsan, Korea</div>
+            <div class="edu-detail">September 2020 – February 2026 &nbsp;|&nbsp; Advisor: Jin Hyuk Choi<br>Thesis: <em>Informed Trading with Oligopolistic Market Makers</em></div>
+        </div>
+        <div class="edu-item">
+            <div class="edu-degree">B.S. in Mathematics Education</div>
+            <div class="edu-school">Sangmyung University, Seoul, Korea</div>
+            <div class="edu-detail">March 2014 – August 2020</div>
         </div>
     </section>
 
@@ -391,7 +402,7 @@
     <section id="presentations">
         <h2>Presentations</h2>
 
-        <h3>Conference Talks</h3>
+        <h3>Conference Presentations</h3>
 
         <div class="pres-category">
             <div class="pres-group">
@@ -438,9 +449,14 @@
             </div>
         </div>
 
-        <h3>Invited Lectures</h3>
+        <h3>Invited Talks and Lectures</h3>
 
         <div class="pres-category">
+            <div class="pres-item">
+                <div class="pres-title">The Mathematics of Insider Trading: An Introduction to the Kyle Model</div>
+                <div class="pres-venue">BK21 Rookies Pitch, Department of Mathematical Sciences, Seoul National University, Oct. 13, 2026</div>
+            </div>
+
             <div class="pres-item">
                 <div class="pres-title">Principles of Option Pricing</div>
                 <div class="pres-venue">Sangmyung University, Apr. 13, 2026</div>
@@ -457,15 +473,11 @@
     <section id="teaching">
         <h2>Teaching</h2>
         <div class="teaching-item">
-            <strong>AI Statistics</strong> — Sungkyunkwan University, 2026 Spring
+            <strong>AI Statistics</strong> — Sungkyunkwan University, Spring 2026 and Fall 2026
         </div>
-    </section>
-
-    <!-- CV -->
-    <section id="cv">
-        <h2>Curriculum Vitae</h2>
-        <p style="margin-bottom: 16px;">You can download my CV as a PDF.</p>
-        <a href="CV_SeongjinKim.pdf" class="cv-link">Download CV (PDF)</a>
+        <div class="teaching-item">
+            <strong>Financial Statistics</strong> — Sungkyunkwan University, Fall 2026
+        </div>
     </section>
 
     <!-- Photos -->
@@ -473,15 +485,15 @@
         <h2>Photos</h2>
         <div class="gallery-grid">
             <div>
-                <img src="profile1.jpeg" alt="Jeju Island, Jan. 2026">
+                <img loading="lazy" src="profile1.jpeg" alt="Jeju Island, Jan. 2026">
                 <div class="gallery-caption">제주도 여행 중 | Jeju Island, Jan. 2026</div>
             </div>
             <div>
-                <img src="profile2.jpeg" alt="Gyeongju International Marathon, Oct. 2024">
+                <img loading="lazy" src="profile2.jpeg" alt="Gyeongju International Marathon, Oct. 2024">
                 <div class="gallery-caption">경주국제마라톤 | Gyeongju International Marathon, Oct. 2024</div>
             </div>
             <div>
-                <img src="profile3.jpeg" alt="Hiking at Ganwoljae, Ulsan, Nov. 2024">
+                <img loading="lazy" src="profile3.jpeg" alt="Hiking at Ganwoljae, Ulsan, Nov. 2024">
                 <div class="gallery-caption">지도교수님, 후배들과 울산 간월재 등산 | Hiking at Ganwoljae, Ulsan, Nov. 2024</div>
             </div>
         </div>
@@ -490,8 +502,16 @@
 </div>
 
 <footer>
-    &copy; 2026 Seongjin Kim. Last updated: July 2026.
+    &copy; 2026 Seongjin Kim. Last updated: November 2, 2026.
 </footer>
 
+<script>
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.querySelector('.nav-links').classList.remove('open');
+        document.querySelector('.hamburger').setAttribute('aria-expanded', 'false');
+    });
+});
+</script>
 </body>
 </html>
