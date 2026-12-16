@@ -162,6 +162,10 @@
             font-weight: 600;
             color: #1a1a1a;
         }
+        .pub-original { font-size: 14px; color: #434343; margin-top: 2px; word-break: keep-all; overflow-wrap: anywhere; }
+        .pub-note { font-weight: 400; color: #555; font-size: 13px; white-space: nowrap; }
+        .pub-journal [lang="ko"] { word-break: keep-all; }
+        .status-accepted { background: #e8f0fe; color: #174ea6; }
         .pub-title a { color: #1a73e8; text-decoration: none; }
         .pub-title a:hover { text-decoration: underline; }
         .pub-authors { font-size: 14px; color: #555; margin-top: 2px; }
@@ -294,7 +298,7 @@
             <li><a href="#publications">Publications</a></li>
             <li><a href="#presentations">Presentations</a></li>
             <li><a href="#teaching">Teaching</a></li>
-            <li><a href="CV_SeongjinKim.pdf">CV</a></li>
+            <li><a href="CV_SeongjinKim_261216.pdf">CV</a></li>
             <li><a href="#photos">Photos</a></li>
         </ul>
     </div>
@@ -314,7 +318,7 @@
                     Sungkyunkwan University, Korea
                 </div>
                 <div class="email">Email: <a href="mailto:seongjinkim@skku.edu">seongjinkim@skku.edu</a></div>
-                <div class="quick-links"><a class="cv-link" href="CV_SeongjinKim.pdf">Curriculum Vitae (PDF)</a></div>
+                <div class="quick-links"><a class="cv-link" href="CV_SeongjinKim_261216.pdf">Curriculum Vitae (PDF)</a></div>
             </div>
             <img src="profile.jpeg" alt="Seongjin Kim" class="home-photo">
         </div>
@@ -341,7 +345,22 @@
     <section id="publications">
         <h2>Publications and Submitted Manuscripts</h2>
 
-        <h3>Published</h3>
+        <h3>Published and Accepted Papers</h3>
+
+        <div class="pub-item">
+            <div class="pub-title">Oligopolistic Kyle models: Discrete-time limits and continuous-time admissibility</div>
+            <div class="pub-authors">Seongjin Kim, Jin Hyuk Choi, and Byung Hwa Lim</div>
+            <div class="pub-journal">SIAM Journal on Financial Mathematics</div>
+            <span class="pub-status status-accepted">Accepted for publication</span>
+        </div>
+
+        <div class="pub-item">
+            <div class="pub-title">Stability of SHAP Explanations across Business Cycle Regimes: Evidence from Credit Risk Models for KOSDAQ Manufacturing SMEs</div>
+            <div class="pub-original" lang="ko">경기국면별 SHAP 설명의 안정성: 코스닥 제조업 중소기업 신용위험 모형을 중심으로</div>
+            <div class="pub-authors">Areum Lee, Seongjin Kim, and Byung Hwa Lim</div>
+            <div class="pub-journal">Korean Management Science Review (<span lang="ko">경영과학</span>), 43(4), 2026 (in Korean)</div>
+            <span class="pub-status status-published">Published</span>
+        </div>
 
         <div class="pub-item">
             <div class="pub-title"><a href="https://arxiv.org/abs/2604.10194">Mandatory Disclosure in Oligopolistic Market Making</a></div>
@@ -362,7 +381,7 @@
 
         <div class="pub-item">
             <div class="pub-title">Multiplicity of Solutions for Double Phase Equations with Concave–Convex Nonlinearities</div>
-            <div class="pub-authors">Woo Jin Joe, Seongjin Kim, Min Wook Oh, and Yun-ho Kim</div>
+            <div class="pub-authors">Woo Jin Joe, Seongjin Kim, Yun-Ho Kim, and Min Wook Oh</div>
             <div class="pub-journal">Journal of Applied Analysis &amp; Computation, 11(6): 2921–2946, 2021</div>
             <span class="pub-status status-published">Published</span>
         </div>
@@ -370,15 +389,17 @@
         <h3>Submitted Manuscripts</h3>
 
         <div class="pub-item">
-            <div class="pub-title">Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility</div>
-            <div class="pub-authors">Seongjin Kim, Jin Hyuk Choi, and Byung Hwa Lim</div>
-            <div class="pub-journal">SIAM Journal on Financial Mathematics — minor revision</div>
-            <span class="pub-status status-revision">Minor Revision</span>
+            <div class="pub-title">Business Model-Oriented Digital Disclosure and Subsequent Asset Turnover: A Sentence-Level Analysis of Korean Listed Firms’ Annual Reports <span class="pub-note">(translated title)</span></div>
+            <div class="pub-original" lang="ko">비즈니스 모델 지향 디지털 공시와 후속 자산회전율: 국내 상장기업 사업보고서의 문장 단위 분석</div>
+            <div class="pub-authors" lang="ko">김재익, 김성진, 임병화</div>
+            <div class="pub-journal">Journal of Corporation and Innovation (<span lang="ko">기업과혁신연구</span>), in Korean</div>
+            <span class="pub-status status-revision">Revise and resubmit</span>
         </div>
 
         <div class="pub-item">
-            <div class="pub-title">A Recursive Monitoring Game with Unbounded Attack Intensities and Stochastic Restarts</div>
+            <div class="pub-title">When to Intervene Against Stealthy Data Exfiltration: A Continuous-Time Monitoring Game</div>
             <div class="pub-authors">Jin Hyuk Choi, Kookyoung Han, and Seongjin Kim</div>
+            <div class="pub-journal">Annals of Operations Research</div>
             <span class="pub-status status-submitted">Submitted</span>
         </div>
     </section>
@@ -502,7 +523,7 @@
 </div>
 
 <footer>
-    &copy; 2026 Seongjin Kim. Last updated: November 2, 2026.
+    &copy; 2026 Seongjin Kim. Last updated: December 16, 2026.
 </footer>
 
 <script>
